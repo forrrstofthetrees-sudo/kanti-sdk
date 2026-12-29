@@ -2,7 +2,7 @@
 
 Text to speech in 254 KB, voice included. [Hear it at kantiai.com](https://kantiai.com) · [Source](https://github.com/kantiai/kanti-sdk) · [Chip builds](https://github.com/kantiai/kanti-tts)
 
-Install with `python -m pip install "kanti-tts @ git+https://github.com/kantiai/kanti-sdk#subdirectory=python"`. The wheel contains the English voice. It uses ctypes and works offline.
+Install with `python -m pip install kanti-tts`. The wheel contains the English voice. It uses ctypes and works offline.
 
 ```python
 from kanti_tts import say, stream, sample_rate, write_wav

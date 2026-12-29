@@ -7,7 +7,7 @@ Kanti Tiny turns English text into 24 kHz mono speech on your device. The JavaSc
 | Start here | Install | First command |
 |---|---|---|
 | [JavaScript](npm/) | `npm install kanti-tts` | `npx kanti-tts "Hello there." out.wav` |
-| [Python](python/) | `python -m pip install "kanti-tts @ git+https://github.com/kantiai/kanti-sdk#subdirectory=python"` | `python -m kanti_tts "Hello there." out.wav` |
+| [Python](python/) | `python -m pip install kanti-tts` | `python -m kanti_tts "Hello there." out.wav` |
 
 ## Put speech on a page
 
