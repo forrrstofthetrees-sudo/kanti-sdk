@@ -1,0 +1,13 @@
+*.tgz
+*.wav
+__pycache__/
+dist/
+build/
+*.egg-info/
+*.dylib
+*.dll
+*.so
+.next/
+.astro/
+node_modules
+target/

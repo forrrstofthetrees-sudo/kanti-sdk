@@ -1,0 +1,36 @@
+---
+import { sampleRate } from "kanti-tts"
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Kanti Tiny with Astro</title>
+  </head>
+  <body>
+    <main>
+      <h1>Kanti Tiny</h1>
+      <label>Text <input value="Hello there." /></label>
+      <button>Speak</button>
+      <output>{sampleRate} Hz</output>
+    </main>
+    <script>
+      import { speak } from "kanti-tts"
+      const button = document.querySelector("button")!
+      const result = document.querySelector("output")!
+      button.onclick = async () => {
+        button.disabled = true
+        result.value = "Speaking…"
+        try {
+          await speak(document.querySelector("input")!.value)
+          result.value = "Done"
+        } catch (error) {
+          result.value = String(error)
+        } finally {
+          button.disabled = false
+        }
+      }
+    </script>
+  </body>
+</html>

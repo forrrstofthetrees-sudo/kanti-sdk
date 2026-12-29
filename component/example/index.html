@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Kanti Tiny button</title>
+<label>Text <input value="Hello there."></label>
+<kanti-say text="Hello there."></kanti-say>
+<script type="module">
+  import "kanti-tts/element"
+  document.querySelector("input").oninput = e =>
+    document.querySelector("kanti-say").setAttribute("text", e.target.value)
+</script>
+</html>

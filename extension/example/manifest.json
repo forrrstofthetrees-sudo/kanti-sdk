@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Read with Kanti Tiny",
+  "version": "1.0.0",
+  "permissions": ["activeTab","scripting"],
+  "action": {"default_popup":"popup.html","default_title":"Read the selection"},
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'; worker-src 'self'"
+  }
+}

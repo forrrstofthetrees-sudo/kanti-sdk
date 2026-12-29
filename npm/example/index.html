@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Kanti Tiny</title>
+<button>Speak</button>
+<output></output>
+<script type="module">
+  import {speak} from "../index.js"
+  const button = document.querySelector("button")
+  button.onclick = async () => {
+    button.disabled = true
+    const out = document.querySelector("output")
+    out.textContent = "Speaking"
+    try { await speak("Hello, I am Kanti."); out.textContent = "Done" }
+    catch (error) { out.textContent = error.message }
+    finally { button.disabled = false }
+  }
+</script>
+</html>

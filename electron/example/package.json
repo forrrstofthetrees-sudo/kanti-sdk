@@ -1,0 +1,10 @@
+{
+  "name": "kanti-electron-reader",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "main.cjs",
+  "scripts": {"build":"vite build","start":"npm run build && electron ."},
+  "dependencies": {"kanti-tts":"^1.0.0"},
+  "devDependencies": {"electron":"^45.8.2","vite":"^8.0.10"}
+}

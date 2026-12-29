@@ -1,0 +1,23 @@
+[build-system]
+requires = []
+build-backend = "backend"
+backend-path = ["."]
+
+[project]
+name = "kanti-tts"
+version = "1.0.0"
+description = "Text to speech in 254 KB. Kanti Tiny speaks English offline."
+requires-python = ">=3.9"
+license = "Apache-2.0"
+readme = "README.md"
+
+[project.optional-dependencies]
+numpy = ["numpy"]
+
+[project.scripts]
+kanti-tts = "kanti_tts.__main__:main"
+
+[project.urls]
+Homepage = "https://kantiai.com"
+Source = "https://github.com/kantiai/kanti-sdk"
+Issues = "https://github.com/kantiai/kanti-sdk/issues"

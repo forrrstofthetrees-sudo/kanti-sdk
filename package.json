@@ -1,0 +1,30 @@
+{
+  "name": "kanti-sdk-examples",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "kanti-tts": "file:./npm",
+    "@angular/common": "20.3.9",
+    "@angular/compiler": "20.3.9",
+    "@angular/core": "20.3.9",
+    "@angular/platform-browser": "20.3.9",
+    "@sveltejs/vite-plugin-svelte": "7.0.0",
+    "@tauri-apps/cli": "2.13.1",
+    "ajv": "8.18.0",
+    "astro": "6.0.5",
+    "next": "15.5.12",
+    "phaser": "3.90.0",
+    "pixi.js": "8.13.2",
+    "playwright": "1.61.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "rxjs": "7.8.2",
+    "solid-js": "1.9.11",
+    "svelte": "5.49.2",
+    "three": "0.166.1",
+    "tslib": "^2.8.1",
+    "typescript": "5.9.3",
+    "vite": "8.0.10",
+    "vue": "3.5.47"
+  }
+}
